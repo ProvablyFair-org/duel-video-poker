@@ -1,9 +1,8 @@
 /**
  * RTP-CLAIM wiring — Duel Video Poker: the per-setting RTP table and the claim it is held to.
  *
- * Added 14 October 2026 under Methodology v1.1, decision D4 (Mike: "D1, D4, D5, D6 (approve the cited
- * versions) and D9: go with your recommendations"; D4: an rtp-claim-table.json for Video Poker, RTP
- * under optimal play).
+ * Added 14 October 2026 under Methodology v1.1: an rtp-claim-table.json for Video Poker, RTP under
+ * optimal play.
  *
  * The rule is src/rtp-claim.ts, a byte-identical copy of the framework's core/rtp-claim.ts (its
  * SHA-256 is compared by conformance C-13), version 1.2.0 (Methodology v1.1, agreed 2026-10-14). The

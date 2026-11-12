@@ -231,7 +231,7 @@ export function run(ctx: VerifyContext): StepResult[] {
   for (const [hash, epochBets] of byHash.entries()) {
     totalEpochs++;
 
-    // ORDER (added 2026-10-19, Mike's QA). The gap and duplicate checks below run on the SORTED
+    // ORDER (added 2026-10-19). The gap and duplicate checks below run on the SORTED
     // nonce set, so on their own they cannot see a sequence served out of order: nonce 6 before
     // nonce 5 sorts to the same set, and every deck still recomputes from its own nonce. In
     // capture order (each bet's `at`; array order breaks a tie) every nonce must exceed the one

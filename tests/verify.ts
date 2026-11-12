@@ -122,7 +122,7 @@ const infoItems: InfoItem[] = statistical.run(ctx);
 const passed   = results.filter(r => r.status === 'PASS').length;
 const flags    = results.filter(r => r.status === 'FLAG').length;
 const hardFail = results.filter(r => r.status === 'FAIL').length;
-// INFO (profile policy INFORMATIONAL — the live-sample fit, Mike 2026-09-29): reported, never counted
+// INFO (profile policy INFORMATIONAL — the live-sample fit, since 2026-09-29): reported, never counted
 // as a flag, never enters the verdict or the exit code.
 const informational = results.filter(r => r.status === 'INFO').length;
 // A capture-origin FLAG (an auditor-side capture retry that left a nonce gap) is disclosed but

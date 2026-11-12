@@ -454,8 +454,8 @@ function logBinomCoeff(n: number, k: number): number {
 
 // Chart.js is inlined verbatim from the npm package pinned in package-lock.json (devDependency
 // chart.js 4.4.1), not loaded from a CDN: the chart is pinned evidence, and a page that fetches its
-// library from a third party renders only while that third party serves the same bytes (Mike's
-// review 2026-09-28, F16).
+// library from a third party renders only while that third party serves the same bytes (since
+// 2026-09-28).
 const CHARTJS_VERSION = '4.4.1';
 const CHARTJS_SOURCE = fs.readFileSync(path.join(path.dirname(require.resolve('chart.js')), 'chart.umd.js'), 'utf8');
 

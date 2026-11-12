@@ -223,7 +223,7 @@ export function run(ctx: VerifyContext): StepResult[] {
   // The text states the BOUND (α); the measured chi-squared statistic and p-value go in
   // `data`, where the reproduction gate compares them under tolerance rather than demanding
   // that a float's decimal rendering be identical on every machine that re-runs this suite.
-  // VP-22 is INFORMATIONAL (profile policy, Mike 2026-09-29: the live-sample fit is informational
+  // VP-22 is INFORMATIONAL (profile policy since 2026-09-29: the live-sample fit is informational
   // everywhere). A rank distribution rejected at α=0.01 is reported as INFO — never a FLAG or a FAIL,
   // never counted, verdict unchanged (it was a FAIL from 2026-09 until this ruling). A card the test
   // could not place, or a card count that is not 5 × the pinned population, is not a fit statistic

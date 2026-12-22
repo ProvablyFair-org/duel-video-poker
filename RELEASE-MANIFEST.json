@@ -2,7 +2,7 @@
   "auditId": "PF-2026-DL08",
   "game": "video-poker",
   "casino": "duel",
-  "release": "v1.2.2",
+  "release": "v1.2.3",
   "framework": "1.1",
   "simulation": {
     "seeding": "pinned",
@@ -29,7 +29,7 @@
     "outputs/optimal-play-rtp.json": "714eca5e92f209b64c8805ed049a3f6915d95a2a616d182f075ccbd4d5ea9fe7",
     "outputs/rtp-convergence.html": "1197fd099a317102a34ff5e3b522bf3631a02065441a21d7bcf3e2b0997931a2",
     "outputs/simulation-results.json": "9ebc10764af0954d340fcaa177b28950a320f78118c7d42107d886ca5ef5848a",
-    "outputs/verification-results.json": "08ef0be7dab5d3fd86a7ababb35849d5e29918b3c144c3a4f9df5b279f15fa29",
+    "outputs/verification-results.json": "15c9d7c45a7b724178406de8e0196e9474f8a4f2ac47f870c6fc3160e7712827",
     "outputs/rtp-claim-table.json": "d16678b014447e3b3f958f9f4ee9c432cf34e0f54a108e48911f812eedc44e54"
   },
   "verdict": "PROVABLY FAIR — Full Pass",
@@ -50,7 +50,7 @@
     "stage": "production",
     "qualifier": null
   },
-  "supersedes": "v1.2.1",
+  "supersedes": "v1.2.2",
   "signature": "SHA256:gEujiJm2pRyq7lQsfYQfQ1r97H/J7GdaKHbOW8GtikY",
   "falsifiability": {
     "registry": "tests/mutations.json",

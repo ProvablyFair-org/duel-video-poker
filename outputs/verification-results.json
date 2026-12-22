@@ -659,7 +659,7 @@
         {
           "id": "VP-22",
           "coverage": "full",
-          "note": "rank (Step 23, 13 ranks, χ² at α = 0.01) and suit (Step 24, 4 suits) fit of all 27,000 dealt cards; informational (policy INFORMATIONAL, Mike 2026-09-29): a rejection at α = 0.01 is INFO — reported, never counted, verdict unchanged (it was a FAIL until this ruling); an unplaceable card or a short card count still FAILs"
+          "note": "rank (Step 23, 13 ranks, χ² at α = 0.01) and suit (Step 24, 4 suits) fit of all 27,000 dealt cards; informational (policy INFORMATIONAL, adopted 2026-09-29): a rejection at α = 0.01 is INFO — reported, never counted, verdict unchanged (it was a FAIL until this ruling); an unplaceable card or a short card count still FAILs"
         }
       ]
     },
@@ -689,7 +689,7 @@
         {
           "id": "VP-22",
           "coverage": "full",
-          "note": "rank (Step 23, 13 ranks, χ² at α = 0.01) and suit (Step 24, 4 suits) fit of all 27,000 dealt cards; informational (policy INFORMATIONAL, Mike 2026-09-29): a rejection at α = 0.01 is INFO — reported, never counted, verdict unchanged (it was a FAIL until this ruling); an unplaceable card or a short card count still FAILs"
+          "note": "rank (Step 23, 13 ranks, χ² at α = 0.01) and suit (Step 24, 4 suits) fit of all 27,000 dealt cards; informational (policy INFORMATIONAL, adopted 2026-09-29): a rejection at α = 0.01 is INFO — reported, never counted, verdict unchanged (it was a FAIL until this ruling); an unplaceable card or a short card count still FAILs"
         }
       ]
     },

@@ -36,7 +36,7 @@ const VP15 = 'coverage split: Step 11 (single declared config; 9 of 10 hand rank
   + 'with its deal-stage RTP share in outputs/payout-coverage.json) and Step 25 (8 planned hold patterns × 100 asserted '
   + 'against EXPECTED_PHASE_E_HOLD_PATTERNS)';
 const VP22 = 'rank (Step 23, 13 ranks, χ² at α = 0.01) and suit (Step 24, 4 suits) fit of all 27,000 dealt cards; informational '
-  + '(policy INFORMATIONAL, Mike 2026-09-29): a rejection at α = 0.01 is INFO — reported, never counted, verdict unchanged '
+  + '(policy INFORMATIONAL, adopted 2026-09-29): a rejection at α = 0.01 is INFO — reported, never counted, verdict unchanged '
   + '(it was a FAIL until this ruling); an unplaceable card or a short card count still FAILs';
 
 export const STEP_CLAIMS: Record<number, StepClaims> = {
